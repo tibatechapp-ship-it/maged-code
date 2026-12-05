@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate agent templates
+        run: python3 scripts/validate_agents.py
+      - name: Lint markdown links
+        run: npx --yes markdown-link-check README.md
+      - name: Project tests
+        run: echo Add your project test command here

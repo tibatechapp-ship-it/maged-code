@@ -1,0 +1,33 @@
+# نظام التشغيل
+.DS_Store
+Thumbs.db
+
+# المحررات
+.idea/
+.vscode/
+*.swp
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# متغيرات البيئة والأسرار
+.env
+.env.*
+!.env.example
+
+# ملفات محلية للوكلاء
+agents/local/
+*.local.md
+*.local.yaml
+
+# سجلات
+*.log
+logs/

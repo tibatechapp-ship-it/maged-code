@@ -6,6 +6,8 @@
 ## [Unreleased]
 
 ### مُضاف
+- وكيل معتمَد `agents/nexus-reviewer/` مع مواصفته `specs/nexus-reviewer.md`.
+- دراسة حالة `docs/case-study/`: اختبار القالب مقابل مراجعة مباشرة على PR أمني حقيقي، مع أدوات التحقق لإعادة الإنتاج.
 - الهيكل الأساسي للقالب: `agents/` و`specs/` و`prompts/` و`templates/`.
 - قوالب وكلاء: planner وreviewer وfixer وtester.
 - قالب مواصفة الوكيل وقالب المهمة.
